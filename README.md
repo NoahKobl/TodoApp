@@ -249,3 +249,29 @@ Was passiert bei git push?
 Die lokalen Commits des Branches, die am Remote noch fehlen, werden auf den Server übertragen. Hat der Remote-Branch inzwischen Commits, die lokal fehlen, wird der Push abgelehnt. In diesem Fall muss man zuerst pullen. Mit git push -u origin main wird zusätzlich der Upstream-Branch gesetzt, sodass künftig git push und git pull ohne weitere Angaben funktionieren.
 
 
+
+\## Szenario 10: Zusammenarbeit im Team (Pull- bzw. Merge-Requests)
+
+
+
+Wie können mehrere Entwickler gleichzeitig an einem Projekt arbeiten?
+
+
+
+Jeder Entwickler hat einen vollständigen Klon des gemeinsamen Remote-Repositories und arbeitet auf eigenen Feature-Branches. Die Branches werden auf das Remote gepusht und über Pull/Merge Requests in main integriert. Durch regelmäßiges Pullen bleibt jeder auf dem aktuellen Stand - eventuelle Konflikte werden beim Merge gelöst.
+
+
+
+Welche Aufgabe haben Pull Requests bzw. Merge Requests?
+
+
+
+Ein Pull/Merge Request ist eine Anfrage, einen Branch in einen anderen (meist main) zu übernehmen. Er ermöglicht Code-Reviews, Diskussionen und Kommentare zu einzelnen Zeilen. Erst nach Prüfung und Freigabe des Requests wird gemergt, wodurch die Qualität von main gesichert wird.
+
+
+
+Warum sollte der Hauptbranch möglichst stabil bleiben?
+
+
+
+main ist die Basis für alle neuen Branches und meist die Version, die ausgeliefert bzw. deployt wird. Ist main fehlerhaft, sind alle Entwickler betroffen, die davon abzweigen oder pullen. Ein stabiler main stellt sicher, dass es jederzeit eine funktionierende, lauffähige Version gibt.
