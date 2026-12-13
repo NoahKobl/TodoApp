@@ -1,5 +1,5 @@
 [hoch] Einkaufen gehen (Brot)
-Übung 4 abgeben
-Wohnung aufräumen
-Sport machen
-Mama anrufen
+[hoch] Übung 4 abgeben
+[niedrig] Wohnung aufräumen
+[mittel] Sport machen
+[hoch] Mama anrufen
