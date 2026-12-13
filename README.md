@@ -32,3 +32,31 @@ Ein Commit speichert einen vollständigen Schnappschuss aller versionierten Date
 
 
 
+\## Szenario 2: Änderungen nachvollziehen
+
+
+
+Was zeigt git diff an?
+
+
+
+git diff zeigt zeilenweise die Unterschiede zwischen dem Working Directory und der Staging Area, also alle Änderungen, die noch nicht mit git add vorgemerkt wurden.
+
+
+
+Worin unterscheiden sich git diff und git diff --staged?
+
+
+
+git diff vergleicht das Working Directory mit der Staging Area. git diff --staged vergleicht die Staging Area mit dem letzten Commit, zeigt also, was beim nächsten git commit übernommen wird.
+
+
+
+Warum sind aussagekräftige Commit-Nachrichten wichtig?
+
+
+
+Die Commit-Historie dient als Dokumentation des Projekts. Gute Nachrichten erklären, was und warum etwas geändert wurde. Das erleichtert Fehlersuche, Code-Reviews, die Zusammenarbeit im Team und das spätere Wiederfinden oder Rückgängigmachen bestimmter Änderungen.
+
+
+
