@@ -80,3 +80,31 @@ Bei git restore <datei> gehen alle Änderungen an dieser Datei im Working Direct
 
 
 
+\## Szenario 4: Ein neues Feature entwickeln (Branching)
+
+
+
+Warum verwendet man Branches?
+
+
+
+Branches sind voneinander unabhängige, parallele Entwicklungslinien. Man kann damit neue Features, Bugfixes oder Experimente isoliert entwickeln, ohne die stabile Version (main) zu verändern.
+
+
+
+Was passiert mit den Dateien beim Wechsel zwischen Branches?
+
+
+
+Git ersetzt den Inhalt des Working Directory durch den Stand des letzten Commits des Ziel-Branches: Dateien werden geändert, hinzugefügt oder gelöscht. Nicht committete Änderungen werden mitgenommen, sofern sie nicht mit dem Ziel-Branch kollidieren - sonst verweigert Git den Wechsel.
+
+
+
+Welche Vorteile bietet die Entwicklung neuer Funktionen in eigenen Branches?
+
+
+
+Der Hauptbranch bleibt stabil und lauffähig. Mehrere Entwickler bzw. Features können parallel entwickelt werden, ohne sich gegenseitig zu stören. Ein misslungenes Feature kann einfach verworfen werden.
+
+
+
