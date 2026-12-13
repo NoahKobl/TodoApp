@@ -1,5 +1,5 @@
 [hoch] Einkaufen gehen (Brot)
-[hoch] Übung 4 abgeben
 [niedrig] Wohnung aufräumen
 [mittel] Sport machen
 [hoch] Mama anrufen
+Fehlerzeile
