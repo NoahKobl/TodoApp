@@ -193,3 +193,31 @@ Was ist der Unterschied zwischen git revert und git reset?
 git revert macht eine Änderung durch einen zusätzlichen Commit rückgängig, die Historie bleibt erhalten. git reset verschiebt den Branch-Zeiger auf einen früheren Commit, die nachfolgenden Commits verschwinden aus der Historie.
 
 
+
+\## Szenario 8: Änderungen vorübergehend sichern (Stashing)
+
+
+
+Wozu dient git stash?
+
+
+
+git stash speichert alle noch nicht committeten Änderungen (Working Directory und Staging Area) vorübergehend in einem Stapel (Stash) und setzt das Working Directory auf den Stand des letzten Commits zurück. Später können die Änderungen wiederhergestellt werden.
+
+
+
+Wann ist Stashing sinnvoll?
+
+
+
+Wenn man mitten in einer unfertigen Arbeit schnell den Branch wechseln muss (z. B. für einen dringenden Bugfix), die Änderungen aber noch nicht committen will.
+
+
+
+Was ist der Unterschied zwischen git stash apply und git stash pop?
+
+
+
+Beide stellen die gesicherten Änderungen wieder her. git stash apply lässt den Eintrag im Stash erhalten (er kann erneut angewendet werden). git stash pop entfernt den Eintrag nach erfolgreichem Anwenden aus der Stash-Liste.
+
+
