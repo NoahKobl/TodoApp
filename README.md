@@ -165,3 +165,31 @@ Wie kann ein Merge-Konflikt aufgelöst werden?
 Die Datei öffnen, entscheiden, welche Version (oder welche Kombination) übernommen wird, und alle Konfliktmarker entfernen. Danach die Datei mit git add als gelöst markieren und den Merge mit git commit abschließen.
 
 
+
+\## Szenario 7: Einen Fehler in der Versionsgeschichte korrigieren
+
+
+
+Wie funktioniert git revert?
+
+
+
+git revert <commit> berechnet die Änderungen des angegebenen Commits und wendet deren Gegenteil an: hinzugefügte Zeilen werden entfernt, entfernte Zeilen wieder eingefügt. Das Ergebnis wird als neuer Commit gespeichert („Revert...“).
+
+
+
+Warum wird beim Revert ein neuer Commit erzeugt?
+
+
+
+Damit die bestehende Historie nicht verändert wird. Der fehlerhafte Commit bleibt nachvollziehbar in der Geschichte, und seine Rücknahme ist ebenfalls dokumentiert.
+
+
+
+Was ist der Unterschied zwischen git revert und git reset?
+
+
+
+git revert macht eine Änderung durch einen zusätzlichen Commit rückgängig, die Historie bleibt erhalten. git reset verschiebt den Branch-Zeiger auf einen früheren Commit, die nachfolgenden Commits verschwinden aus der Historie.
+
+
