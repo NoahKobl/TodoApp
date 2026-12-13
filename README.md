@@ -108,3 +108,30 @@ Der Hauptbranch bleibt stabil und lauffähig. Mehrere Entwickler bzw. Features k
 
 
 
+\## Szenario 5: Das neue Feature integrieren (Merge)
+
+
+
+Was passiert bei einem Merge?
+
+
+
+Die Änderungen eines Branches werden in den aktuellen Branch übernommen. Falls beide Branches eigene Commits haben, entsteht ein Merge-Commit mit zwei Eltern. Hat nur der Feature-Branch neue Commits, erfolgt ein Fast-Forward.
+
+
+
+Was versteht man unter einem Fast-Forward-Merge?
+
+
+
+Wenn der Zielbranch (main) seit dem Abzweigen des Feature-Branches keine eigenen Commits bekommen hat, muss nichts zusammengeführt werden. Git schiebt den Zeiger von main einfach auf den letzten Commit des Feature-Branches vor. Es entsteht kein Merge-Commit, die Historie bleibt linear.
+
+
+
+Warum kann ein Branch nach einem erfolgreichen Merge gelöscht werden?
+
+
+
+Nach dem Merge sind alle Commits des Feature-Branches in main enthalten, es geht beim Löschen also nichts verloren. Das Löschen hält die Branch-Liste übersichtlich.
+
+
