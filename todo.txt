@@ -4,3 +4,4 @@
 [mittel] Sport machen
 [hoch] Mama anrufen
 [mittel] Staub saugen
+[niedrig] Pflanzen gießen
