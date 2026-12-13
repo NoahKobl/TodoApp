@@ -60,3 +60,23 @@ Die Commit-Historie dient als Dokumentation des Projekts. Gute Nachrichten erkl�
 
 
 
+\## Szenario 3: Einen Fehler rückgängig machen
+
+
+
+Was ist der Unterschied zwischen git restore und git restore --staged?
+
+
+
+git restore <datei> setzt die Datei im Working Directory auf den Stand der Staging Area (bzw. des letzten Commits) zurück, die lokalen Änderungen werden also verworfen. git restore --staged <datei> nimmt die Änderung nur aus der Staging Area heraus. Die Datei im Working Directory bleibt unverändert, die Änderung ist also nicht verloren, sondern nur nicht mehr vorgemerkt.
+
+
+
+Welche Änderungen gehen beim Wiederherstellen einer Datei verloren?
+
+
+
+Bei git restore <datei> gehen alle Änderungen an dieser Datei im Working Directory verloren, die noch nicht vorgemerkt bzw. committet wurden. Diese sind unwiderruflich weg, weil Git sie nie gespeichert hat. Bereits committete Stände (und mit git add vorgemerkte Inhalte) bleiben erhalten. Bei git restore --staged geht nichts verloren.
+
+
+
