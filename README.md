@@ -137,3 +137,31 @@ Warum kann ein Branch nach einem erfolgreichen Merge gelöscht werden?
 Nach dem Merge sind alle Commits des Feature-Branches in main enthalten, es geht beim Löschen also nichts verloren. Das Löschen hält die Branch-Liste übersichtlich.
 
 
+
+\## Szenario 6: Einen Merge-Konflikt lösen
+
+
+
+Wann entsteht ein Merge-Konflikt?
+
+
+
+Wenn beide Branches dieselben Zeilen derselben Datei unterschiedlich geändert haben, oder wenn eine Datei auf einer Seite gelöscht und auf der anderen geändert wurde. Git kann dann nicht automatisch entscheiden, welche Version richtig ist.
+
+
+
+Wie kennzeichnet Git widersprüchliche Änderungen?
+
+
+
+Git schreibt Konfliktmarker in die betroffene Datei: Zwischen <<<<<<< HEAD und ======= steht die Version des aktuellen Branches (main), zwischen ======= und >>>>>>> feature-layout die Version des anderen Branches. git status listet die Datei als „both modified“ unter „Unmerged paths“, und git diff zeigt die Konfliktstellen an.
+
+
+
+Wie kann ein Merge-Konflikt aufgelöst werden?
+
+
+
+Die Datei öffnen, entscheiden, welche Version (oder welche Kombination) übernommen wird, und alle Konfliktmarker entfernen. Danach die Datei mit git add als gelöst markieren und den Merge mit git commit abschließen.
+
+
